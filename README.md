@@ -1,70 +1,41 @@
-# Getting Started with Create React App
+# Concu Patisserie - Task 3
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+🔹 Project Identification
 
-## Available Scripts
+Track: Full Stack Web Development
+Track Code: FS
+Repository Name: FUTURE_FS_03
 
-In the project directory, you can run:
+🔹 Task Overview
 
-### `npm start`
+The objective of this project is to develop a premium, responsive business website for **Concu Patisserie**. This task involved rebranding an existing coffee shop concept into a high-end patisserie with a focus on refined UI/UX and a curated "Pinterest aesthetic."
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+🔹 Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Pinterest Aesthetic Menu: Features 8 signature items with high-resolution, professional food photography.
+Elegant UI/UX: Custom-styled sections for Hero, About, and Menu designed for a luxury brand feel.
+Reservation System: An interactive frontend booking form for table reservation simulations.
+Responsive Design: Fully optimized for mobile, tablet, and desktop viewing.
+Pure Frontend Architecture: Streamlined React application deployed without a backend for high performance.
 
-### `npm test`
+🔹 Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Frontend: React.js (Custom CSS, Flexbox, Grid)
+Design Style: Pinterest-inspired Moody Aesthetic
 
-### `npm run build`
+🔹 Skills Demonstrated
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Frontend Branding: Successfully re-engineered a project's identity from Urban Brew to Concu Patisserie.
+Responsive Web Design: Creating complex grids that adapt to all screen sizes.
+UI/UX Refinement: Curating visual assets to align with a specific high-end brand tone.
+Component-Based Development: Managing modular React components for scalability.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+🔹 Setup & Installation
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Clone this repository: `git clone https://github.com/ashish-poojary/FUTURE_FS_03.git`
+2. Navigate to the project folder: `cd concu`
+3. Install dependencies: `npm install`
+4. Start the application: `npm start`
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+*Developed by Ashish Poojary, MCA Student at BIT Bangalore, as part of the Future Interns Internship (January 2026).*
